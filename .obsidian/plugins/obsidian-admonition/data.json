@@ -2,7 +2,7 @@
   "userAdmonitions": {
     "math": {
       "type": "math",
-      "color": "66, 133, 0",
+      "color": "rgb(66, 133, 0)",
       "icon": {
         "name": "xing-square",
         "type": "font-awesome"
@@ -14,10 +14,10 @@
     },
     "blocks": {
       "type": "blocks",
-      "color": "153, 136, 20",
+      "color": "rgb(153, 136, 20)",
       "icon": {
         "name": "layer-group",
-        "type": "font-awesome"
+        "type": "fas"
       },
       "command": false,
       "title": "Building Blocks",
@@ -26,7 +26,7 @@
     },
     "apply": {
       "type": "apply",
-      "color": "97, 2, 212",
+      "color": "rgb(97, 2, 212)",
       "icon": {
         "type": "octicons",
         "name": "checklist"
@@ -38,10 +38,10 @@
     },
     "essay": {
       "type": "essay",
-      "color": "157, 66, 6",
+      "color": "rgb(157, 66, 6)",
       "icon": {
         "name": "pen-nib",
-        "type": "font-awesome"
+        "type": "fas"
       },
       "command": false,
       "title": "Essays",
@@ -50,10 +50,10 @@
     },
     "method": {
       "type": "method",
-      "color": "255, 182, 26",
+      "color": "rgb(255, 182, 26)",
       "icon": {
         "name": "hammer",
-        "type": "font-awesome"
+        "type": "fas"
       },
       "command": false,
       "title": "Method",
@@ -63,7 +63,7 @@
     },
     "options": {
       "type": "options",
-      "color": "133, 122, 122",
+      "color": "rgb(133, 122, 122)",
       "icon": {
         "type": "obsidian",
         "name": "Option"
@@ -75,7 +75,7 @@
     },
     "resource": {
       "type": "resource",
-      "color": "171, 247, 190",
+      "color": "rgb(171, 247, 190)",
       "icon": {
         "type": "rpg",
         "name": "gold-bar"
@@ -88,28 +88,28 @@
   },
   "syntaxHighlight": true,
   "copyButton": false,
-  "version": "11.0.0",
+  "version": "12.0.11",
   "autoCollapse": true,
   "defaultCollapseType": "open",
   "injectColor": true,
   "parseTitles": true,
   "dropShadow": true,
   "hideEmpty": false,
+  "icons": [
+    "octicons",
+    "rpg",
+    "fas"
+  ],
+  "rpgDownloadedOnce": false,
+  "useSnippet": false,
+  "snippetPath": "custom-admonitions.dea653",
   "open": {
     "admonitions": true,
     "icons": false,
     "other": true,
     "advanced": true
   },
-  "icons": [
-    "octicons",
-    "rpg"
-  ],
-  "useFontAwesome": true,
-  "rpgDownloadedOnce": false,
-  "msDocConverted": false,
-  "useSnippet": false,
-  "snippetPath": "custom-admonitions.dea653",
+  "useFontAwesome": false,
   "syncLinks": true,
   "allowMSSyntax": true,
   "msSyntaxIndented": true,

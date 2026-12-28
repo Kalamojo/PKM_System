@@ -3,8 +3,8 @@
   "authorUrl": "https://ericmika.com",
   "description": "Sync flashcards from a folder in your vault to Anki. Pure Markdown syntax. No fuss.",
   "id": "yanki",
-  "version": "1.10.1",
+  "version": "1.14.5",
   "isDesktopOnly": true,
-  "minAppVersion": "1.6.5",
+  "minAppVersion": "1.9.12",
   "name": "Yanki"
 }

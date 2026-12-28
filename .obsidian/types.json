@@ -39,6 +39,8 @@
     "total-cost": "number",
     "excalidraw-embed-md": "checkbox",
     "interview-2": "date",
-    "excalidraw-export-internal-links": "checkbox"
+    "excalidraw-export-internal-links": "checkbox",
+    "excalidraw-anchors": "multitext",
+    "excalidraw-thumbnail": "text"
   }
 }
